@@ -4,6 +4,10 @@
 
 **Active Directory hygiene with any domain user: password and lockout policy, krbtgt age, privileged groups, PASSWD_NOTREQD, reversible encryption, passwords in descriptions, stale accounts and end-of-life computers.**
 
+![ADPosture — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Every internal pentest report has an "Active Directory hygiene" section, and every domain user can read the data
 behind it. ADPosture reads it over LDAP in one pass and turns it into findings with the accounts named: the default
 password and lockout policy (and fine-grained policies), the age of the krbtgt key, who is in the privileged groups
